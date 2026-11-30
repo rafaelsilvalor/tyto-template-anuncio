@@ -1,7 +1,7 @@
 {
   "name": "anuncio",
   "version": "0.14.1",
-  "engine": ">=0.32",
+  "engine": ">=0.33",
   "contributes": ["template-pack"],
   "permissions": ["font:CircularXX"]
 }
