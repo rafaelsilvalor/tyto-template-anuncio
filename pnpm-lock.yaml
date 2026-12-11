@@ -15,17 +15,17 @@ importers:
         specifier: ^26.6.2
         version: 26.6.6
       '@tyto/core':
-        specifier: npm:@rafaelsilvalor/tyto-core@^0.59.0
-        version: '@rafaelsilvalor/tyto-core@0.59.0'
+        specifier: npm:@rafaelsilvalor/tyto-core@^0.62.0
+        version: '@rafaelsilvalor/tyto-core@0.62.0'
       '@tyto/house-style':
-        specifier: npm:@rafaelsilvalor/tyto-house-style@^0.9.2
-        version: '@rafaelsilvalor/tyto-house-style@0.9.2'
+        specifier: npm:@rafaelsilvalor/tyto-house-style@^0.9.8
+        version: '@rafaelsilvalor/tyto-house-style@0.9.8'
       '@tyto/plugin-api':
-        specifier: npm:@rafaelsilvalor/tyto-plugin-api@^0.32.0
-        version: '@rafaelsilvalor/tyto-plugin-api@0.32.0'
+        specifier: npm:@rafaelsilvalor/tyto-plugin-api@^0.33.1
+        version: '@rafaelsilvalor/tyto-plugin-api@0.33.1'
       '@tyto/template-kit':
-        specifier: npm:@rafaelsilvalor/tyto-template-kit@^0.26.0
-        version: '@rafaelsilvalor/tyto-template-kit@0.26.0'
+        specifier: npm:@rafaelsilvalor/tyto-template-kit@^0.31.0
+        version: '@rafaelsilvalor/tyto-template-kit@0.31.0'
       eslint:
         specifier: ^10.11.0
         version: 10.15.0
@@ -327,29 +327,29 @@ packages:
   '@oxc-project/types@0.156.0':
     resolution: {integrity: sha512-1Duyg48TdJNdyhEB8Xn1L36bT9Pv6GUtlKjHxOys8xkaF/rQq3XJE+bAurSK/AgIz5mGFsb77cn9Pb20+WCScw==}
 
-  '@rafaelsilvalor/tyto-brief-lang@0.12.11':
-    resolution: {integrity: sha512-EKnsHP2p8WFoh7a4oLnItpTVyTvFc9/V6ZOqzFXpXND2VAaJCDpMI8T/9M3WTbg+irF0YvnUnR5CDFtbDKIPqw==, tarball: https://npm.pkg.github.com/download/@rafaelsilvalor/tyto-brief-lang/0.12.11/7bb4e8d71dea9fa73154012b57c842652e1bf71f}
+  '@rafaelsilvalor/tyto-brief-lang@0.12.14':
+    resolution: {integrity: sha512-F0JfMmBOXvrUEz93MKqKDo7EsuSghIgZuspASWsywu0ciGdGNPGGT7ZP4evVQI3e1gost/B+NmdguwOW0CcnQg==, tarball: https://npm.pkg.github.com/download/@rafaelsilvalor/tyto-brief-lang/0.12.14/9a66f4a630447567b01984dc820be9e4aea06706}
 
-  '@rafaelsilvalor/tyto-core@0.59.0':
-    resolution: {integrity: sha512-Se63jCUaNZofYyvJL4sgTZCKWkPb3OkihcLOFL7ex7FxKL75N75HRQ2V3KeqwMbM0nNuuwMeA81+R1axyvcCOw==, tarball: https://npm.pkg.github.com/download/@rafaelsilvalor/tyto-core/0.59.0/8ccdedd80dab0be328a9a00f42e04dc5c0ca92bb}
+  '@rafaelsilvalor/tyto-core@0.62.0':
+    resolution: {integrity: sha512-PpW0+VWG5r01DEXmaEBSbVf8RL6+KwOun3cik5IN6xWfsJGEJ3+8BTHQ0adUWZkw/n2aLJ/TjW8LBKx+VUvU3Q==, tarball: https://npm.pkg.github.com/download/@rafaelsilvalor/tyto-core/0.62.0/675966e56d14a928a02697859753a99592c8ca00}
 
-  '@rafaelsilvalor/tyto-export-html@0.8.17':
-    resolution: {integrity: sha512-6AS9AacgdPgMnXX6t2bVDehgmfSrC6hY71fbeewB8qiT7Cs4BjmTR331Ypj/j0S/ifij9lB6nR5D7zsx0dGh3w==, tarball: https://npm.pkg.github.com/download/@rafaelsilvalor/tyto-export-html/0.8.17/b92a3873a7109394708b272bd464ba762ea2a94c}
+  '@rafaelsilvalor/tyto-export-html@0.10.0':
+    resolution: {integrity: sha512-3KPkaNXuM6Gl+/6BujaKKGGBK2m/xfiYZo0gHPYzQ07N755WVhYUNaQzH2id/UBUSnsHrVRozK9CwRrORPd16A==, tarball: https://npm.pkg.github.com/download/@rafaelsilvalor/tyto-export-html/0.10.0/38bea98d14706e1d9ea36596eb7851d544edf3de}
 
-  '@rafaelsilvalor/tyto-house-style@0.9.2':
-    resolution: {integrity: sha512-Ko42cWgQPyrv4NCLDDUlesCCArwi6OL9DUe1eO1zEhP71+xTeOGB2olfOJsq+rU4O/LZArfqo8BsFCzugTQDmQ==, tarball: https://npm.pkg.github.com/download/@rafaelsilvalor/tyto-house-style/0.9.2/63479f31e5a6670b5e00a36afdfff8e7750ccf7f}
+  '@rafaelsilvalor/tyto-house-style@0.9.8':
+    resolution: {integrity: sha512-6qcticJhuvk2+8rl162lLXP4WjIP+EbxgPBDmSyEqIV7jUvdqV2ZNUJYCZBvQYJUTPMNRkpQ3X0i9a/UFGoYtw==, tarball: https://npm.pkg.github.com/download/@rafaelsilvalor/tyto-house-style/0.9.8/9bc23ef1f3b680c079a6d6a55eb4206d8ee6c19f}
 
-  '@rafaelsilvalor/tyto-plugin-api@0.32.0':
-    resolution: {integrity: sha512-Zrgy8hbyOo0qXNJw11B9q5ESW3e7PP3Y7cWy01iJFEiB/oWPSyng/yEFhBsTIGCR4q4c5hc5yNQke5+qvM9AwA==, tarball: https://npm.pkg.github.com/download/@rafaelsilvalor/tyto-plugin-api/0.32.0/9af2ccad5778d4ea5dd6b3a336421814fe701b82}
+  '@rafaelsilvalor/tyto-plugin-api@0.33.1':
+    resolution: {integrity: sha512-X2VwW/pUn4AUlmdVbAWvCD6t6w2DKsCGHGAmTsTYZ0jd9Etg48HYkxqNyd9roICId0gTMfJ8swj9Oe0lZ+Uq+g==, tarball: https://npm.pkg.github.com/download/@rafaelsilvalor/tyto-plugin-api/0.33.1/4101d90893367d77c3439e70dd924284f2605339}
 
-  '@rafaelsilvalor/tyto-recipe@0.14.7':
-    resolution: {integrity: sha512-RE+bxfySOSqMILQlN793m7M4Ig8cYBRlL20H1I5e1JUIR+Drj5wxQAIp7rdrllh1UKGoLlLyIpQdEpNAkPxgpA==, tarball: https://npm.pkg.github.com/download/@rafaelsilvalor/tyto-recipe/0.14.7/08b32bf81b04f12a474cf5312da7e1c932a0095f}
+  '@rafaelsilvalor/tyto-recipe@0.14.10':
+    resolution: {integrity: sha512-jjVGcw6+U5tilwaRRn/Aalq/2saIqGFZuQ7A0Se9t6shx0LiYFdWRBJ7PQ3/iml4zfBserHvt1uUddaDoRs25Q==, tarball: https://npm.pkg.github.com/download/@rafaelsilvalor/tyto-recipe/0.14.10/3e61996a10d8915996b9fdaa3a367ea9cfd9dcce}
 
-  '@rafaelsilvalor/tyto-template-kit@0.26.0':
-    resolution: {integrity: sha512-UKAn65vemXHpwvB5ol5DXpGp5fh8ZLgVGnhFzDVtieLKffjeuaIycrxXLTH62wT0dsaB+OEwwgMH7l8USH8dFg==, tarball: https://npm.pkg.github.com/download/@rafaelsilvalor/tyto-template-kit/0.26.0/6d9df8cd08018b3ae4294ab929dd0e49d275c6de}
+  '@rafaelsilvalor/tyto-template-kit@0.31.0':
+    resolution: {integrity: sha512-iF1vAoOr7gZM2r57luSJEyoHVgu0zACWVAIKVBgRyavWs9yl2Z1FNrQEsDm3Ch3CE6e/V8ZVcFBdTX53lYxzLg==, tarball: https://npm.pkg.github.com/download/@rafaelsilvalor/tyto-template-kit/0.31.0/df7a4b4223e95e9c96142c2153f5c6deca3c11b3}
 
-  '@rafaelsilvalor/tyto-template-lang@0.8.36':
-    resolution: {integrity: sha512-+HRUGNh3hdGF6Q7PG1SGWrJFhcc5fiRDcrwAeAdWNztDFe0TfPCMZg7W6drZC2KdxXxS1XN3bzMWmo8o0+56Cw==, tarball: https://npm.pkg.github.com/download/@rafaelsilvalor/tyto-template-lang/0.8.36/631d9b144d60e78c3640e7c85fbc003644a7035d}
+  '@rafaelsilvalor/tyto-template-lang@0.8.39':
+    resolution: {integrity: sha512-8PU6BhCrrN8rTDtjN9CtXsOLhQaBJwVvOdl2nfiYwBaJMX0vNkOoJB5c2x1UzQitd4TKU3slJ37vT6btkgedeg==, tarball: https://npm.pkg.github.com/download/@rafaelsilvalor/tyto-template-lang/0.8.39/bb2289f9c1192efd29a74573dfff2a4758ef6bdf}
 
   '@rolldown/binding-android-arm-eabi@1.2.19':
     resolution: {integrity: sha512-e+Ebe0WT+9tbXmNKPIiC8YrWAHYwug3m6i4p3rZGGulfZri1jtI4HslT+OZnFf/OIHowWF71DTlHwXBP2SiA7A==}
@@ -1617,57 +1617,57 @@ snapshots:
 
   '@oxc-project/types@0.156.0': {}
 
-  '@rafaelsilvalor/tyto-brief-lang@0.12.11':
+  '@rafaelsilvalor/tyto-brief-lang@0.12.14':
     dependencies:
       '@lezer/common': 1.5.5
       '@lezer/highlight': 1.2.5
       '@lezer/lr': 1.4.12
-      '@tyto/core': '@rafaelsilvalor/tyto-core@0.59.0'
+      '@tyto/core': '@rafaelsilvalor/tyto-core@0.62.0'
       yaml: 2.9.1
 
-  '@rafaelsilvalor/tyto-core@0.59.0':
+  '@rafaelsilvalor/tyto-core@0.62.0':
     dependencies:
       fontkit: 2.0.4
       yaml: 2.9.1
       zod: 4.6.7
 
-  '@rafaelsilvalor/tyto-export-html@0.8.17':
+  '@rafaelsilvalor/tyto-export-html@0.10.0':
     dependencies:
-      '@tyto/core': '@rafaelsilvalor/tyto-core@0.59.0'
-      '@tyto/plugin-api': '@rafaelsilvalor/tyto-plugin-api@0.32.0'
+      '@tyto/core': '@rafaelsilvalor/tyto-core@0.62.0'
+      '@tyto/plugin-api': '@rafaelsilvalor/tyto-plugin-api@0.33.1'
 
-  '@rafaelsilvalor/tyto-house-style@0.9.2':
+  '@rafaelsilvalor/tyto-house-style@0.9.8':
     dependencies:
-      '@tyto/core': '@rafaelsilvalor/tyto-core@0.59.0'
-      '@tyto/template-kit': '@rafaelsilvalor/tyto-template-kit@0.26.0'
+      '@tyto/core': '@rafaelsilvalor/tyto-core@0.62.0'
+      '@tyto/template-kit': '@rafaelsilvalor/tyto-template-kit@0.31.0'
 
-  '@rafaelsilvalor/tyto-plugin-api@0.32.0':
+  '@rafaelsilvalor/tyto-plugin-api@0.33.1':
     dependencies:
-      '@tyto/core': '@rafaelsilvalor/tyto-core@0.59.0'
-      '@tyto/recipe': '@rafaelsilvalor/tyto-recipe@0.14.7'
+      '@tyto/core': '@rafaelsilvalor/tyto-core@0.62.0'
+      '@tyto/recipe': '@rafaelsilvalor/tyto-recipe@0.14.10'
       yaml: 2.9.1
       zod: 4.6.7
 
-  '@rafaelsilvalor/tyto-recipe@0.14.7':
+  '@rafaelsilvalor/tyto-recipe@0.14.10':
     dependencies:
-      '@tyto/brief-lang': '@rafaelsilvalor/tyto-brief-lang@0.12.11'
-      '@tyto/core': '@rafaelsilvalor/tyto-core@0.59.0'
+      '@tyto/brief-lang': '@rafaelsilvalor/tyto-brief-lang@0.12.14'
+      '@tyto/core': '@rafaelsilvalor/tyto-core@0.62.0'
       jsonc-parser: 3.3.1
       zod: 4.6.7
 
-  '@rafaelsilvalor/tyto-template-kit@0.26.0':
+  '@rafaelsilvalor/tyto-template-kit@0.31.0':
     dependencies:
-      '@tyto/brief-lang': '@rafaelsilvalor/tyto-brief-lang@0.12.11'
-      '@tyto/core': '@rafaelsilvalor/tyto-core@0.59.0'
-      '@tyto/export-html': '@rafaelsilvalor/tyto-export-html@0.8.17'
-      '@tyto/template-lang': '@rafaelsilvalor/tyto-template-lang@0.8.36'
+      '@tyto/brief-lang': '@rafaelsilvalor/tyto-brief-lang@0.12.14'
+      '@tyto/core': '@rafaelsilvalor/tyto-core@0.62.0'
+      '@tyto/export-html': '@rafaelsilvalor/tyto-export-html@0.10.0'
+      '@tyto/template-lang': '@rafaelsilvalor/tyto-template-lang@0.8.39'
 
-  '@rafaelsilvalor/tyto-template-lang@0.8.36':
+  '@rafaelsilvalor/tyto-template-lang@0.8.39':
     dependencies:
       '@lezer/common': 1.5.5
       '@lezer/highlight': 1.2.5
       '@lezer/lr': 1.4.12
-      '@tyto/core': '@rafaelsilvalor/tyto-core@0.59.0'
+      '@tyto/core': '@rafaelsilvalor/tyto-core@0.62.0'
 
   '@rolldown/binding-android-arm-eabi@1.2.19':
     optional: true
